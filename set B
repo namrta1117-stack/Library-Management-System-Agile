@@ -1,0 +1,131 @@
+    1. Acceptance Criteria
+
+    Acceptance criteria are written using the Given–When–Then framework.
+    US01: Admin Login
+        Given: The admin has a registered account.
+        When: The admin enters valid login credentials.
+        Then: The system should allow access to the admin dashboard.
+    US02: Add New Books
+        Given: The librarian is logged into the system.
+        When: The librarian enters valid book details and clicks Add Book.
+        Then: The system should save the book information successfully.
+    US03: Search Books
+        Given: The student opens the library system.
+        When: The student enters a book title or author name.
+        Then: The system should display matching books.
+    US04: Borrow Books
+        Given: The student is logged in and the book is available.
+        When: The student requests to borrow the book.
+        Then: The system should record the borrowing transaction and update book availability.
+    US05: Return Books
+        Given: The student has borrowed a book.
+        When: The student returns the book.
+        Then: The system should update the book status to Available.
+    US06: Manage Book Records
+        Given: The librarian is logged into the system.
+        When: The librarian updates existing book details.
+        Then: The system should save the updated information.
+    US07: Check Book Availability
+        Given: The faculty member opens the library catalog.
+        When: The faculty member searches for a particular book.
+        Then: The system should display whether the book is Available or Borrowed.
+    US08: Manage User Accounts
+        Given: The admin is logged into the system.
+        When: The admin creates or updates a user account.
+        Then: The system should save the account information.
+    2. Definition of Ready (DoR)
+
+    A user story must satisfy the following checklist before development begins.
+        User story is clearly written in Agile format.
+        Business requirements are clearly defined.
+        Acceptance criteria are documented.
+        Dependencies are identified.
+        Required UI designs or wireframes are available, if applicable.
+        Story is estimated by the development team.
+        Story is small enough to complete within a sprint.
+    3. Definition of Done (DoD)
+
+    A user story is considered complete only when all the following conditions are satisfied.
+        Development work is completed.
+        Code follows project coding standards.
+        Unit testing is completed successfully.
+        Integration testing is completed.
+        Acceptance criteria are fulfilled.
+        Code review is completed and approved.
+        No critical or high-priority bugs remain.
+        Documentation is updated.
+        Changes are successfully merged into the main branch.
+    Set C: Agile Board Mapping
+    1. Agile Board
+
+    The following Agile board represents the progress of all user stories.
+    Backlog	To Do	In Progress	Review	Done
+    US09	US03	US02	US04	US01
+    US10	US05	US06	US07	US08
+    2. Agile Board Diagram
+    text
+
+    +-------------+-------------+-------------+-------------+-------------+
+    |   BACKLOG   |    TO DO    | IN PROGRESS|   REVIEW    |    DONE     |
+    +-------------+-------------+-------------+-------------+-------------+
+    |             |             |             |             |             |
+    |   US09      |   US03      |   US02      |   US04      |   US01      |
+    |             |             |             |             |             |
+    |   US10      |   US05      |   US06      |   US07      |   US08      |
+    |             |             |             |             |             |
+    +-------------+-------------+-------------+-------------+-------------+
+
+    3. Agile Board Column Description
+    Column	Description
+    Backlog	User stories identified but not yet prioritized for development.
+    To Do	User stories selected and ready for development.
+    In Progress	User stories currently being developed.
+    Review	Completed development work awaiting code review and testing.
+    Done	User stories that satisfy the Definition of Done.
+    4. Agile Workflow
+
+    The user stories move through the following workflow:
+
+    Backlog → To Do → In Progress → Review → Done
+
+    Each user story progresses through these stages until all acceptance criteria are fulfilled and the Definition of Done is satisfied.
+    Conclusion
+
+    This assignment demonstrates
+
+    There was an error committing your changes: namrta1117-stack has committed since you started editing. See what changed
+
+    This error means another commit was pushed to the repository while you were editing the file.
+
+    GitHub detected that the repository has changed since you started editing, so it couldn't commit your changes directly.
+    How to fix it
+        Open your GitHub repository.
+        Navigate to the file you were editing (e.g., README.md).
+        Copy your unsaved changes somewhere safe.
+        Refresh the GitHub page.
+        Open the latest version of README.md.
+        Click the Edit (pencil) icon.
+        Add your changes to the latest version.
+        Click Commit changes.
+    Why did this happen?
+
+    The GitHub user namrta1117-stack committed changes while you were editing.
+
+    This creates a version conflict.
+
+    Important: Don't overwrite the latest changes. Merge your content with the updated file before committing.
+
+    If you share your GitHub repository link or the changed file content, I can help you merge the changes without losing anyone's work.
+
+ChatGPT is AI and can make mistakes.
+New chat
+Images
+Shopping
+Plugins
+See plans and pricing
+Help
+Deep research
+Settings
+Get responses tailored to you
+
+Log in to get answers based on saved chats, plus create images and upload files.
