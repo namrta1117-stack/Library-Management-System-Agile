@@ -1,0 +1,61 @@
+. Stakeholder Identification
+
+Stakeholders are the people who interact with, manage, or are affected by the Library Management System.
+
+The following are the main stakeholders:
+Sr. No.	Stakeholder	Role	Responsibilities
+1	Admin	System administrator	Manages the system, creates user accounts, and controls access permissions.
+2	Librarian	Library manager	Adds books, updates book details, issues books, and manages returns.
+3	Student	End user	Searches for books, borrows books, and checks due dates.
+4	Faculty	End user	Searches for reference books and borrows books for academic purposes.
+5	Library Assistant	Support staff	Helps the librarian with book arrangement, issuing, and returning books.
+6	Management	Decision-maker	Monitors library activities and reviews reports.
+Explanation of Stakeholders
+
+    Admin: Responsible for maintaining the system and managing user accounts.
+    Librarian: Responsible for managing books, issuing books, and tracking returned books.
+    Student: Uses the system to search and borrow books.
+    Faculty: Uses the system to access academic and reference materials.
+    Library Assistant: Helps in daily library operations.
+    Management: Checks library performance and makes decisions based on reports.
+
+2. User Story Creation
+
+A user story describes a feature from the user's point of view.
+
+Standard Agile Format:
+
+As a <role>, I want <goal>, so that <benefit>.
+User Stories for Library Management System
+
+User Story 1: User Login
+
+As a student, I want to log in to the library management system, so that I can access library services securely.
+
+User Story 2: Search Books
+
+As a student, I want to search for books by title, author, or category, so that I can easily find the books I need.
+
+User Story 3: Issue Books
+
+As a student, I want to request a book, so that I can borrow it for my studies.
+
+User Story 4: Return Books
+
+As a student, I want to return borrowed books, so that I can complete my borrowing process.
+
+User Story 5: Manage Books
+
+As a librarian, I want to add, update, and delete book details, so that the library database remains accurate.
+
+User Story 6: Check Book Availability
+
+As a student, I want to check book availability, so that I know whether a book is available before visiting the library.
+
+User Story 7: Fine Calculation
+
+As a librarian, I want the system to calculate late return fines automatically, so that fine management becomes easier.
+
+User Story 8: Generate Reports
+
+As an admin, I want to generate library reports, so that I can monitor book issues, returns, and available books.
