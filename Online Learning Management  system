@@ -1,0 +1,9 @@
+ID	User	User Story
+US1	Student	As a student, I want to register and log in so that I can access the platform.
+US2	Student	As a student, I want to browse courses so that I can select courses.
+US3	Student	As a student, I want to enroll in courses so that I can start learning.
+US4	Student	As a student, I want to download study materials so that I can study anytime.
+US5	Instructor	As an instructor, I want to create courses so that I can teach students.
+US6	Instructor	As an instructor, I want to upload study materials so that students can access them.
+US7	Student	As a student, I want to submit assignments so that my work can be evaluated.
+US8	Instructor	As an instructor, I want to grade assignments so that I can provide feedback.
